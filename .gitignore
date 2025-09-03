@@ -1,0 +1,10 @@
+node_modules/
+npm-debug.log
+.expo/
+.expo-shared/
+*.expo
+dist/
+build/
+*.tsbuildinfo
+logs/
+*.log
